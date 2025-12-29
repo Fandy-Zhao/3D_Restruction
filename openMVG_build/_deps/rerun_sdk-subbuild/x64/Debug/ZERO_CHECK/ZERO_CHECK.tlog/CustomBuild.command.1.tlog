@@ -1,0 +1,10 @@
+^F:\3D_RESTRUCTION\OPENMVG_BUILD\_DEPS\RERUN_SDK-SUBBUILD\CMAKEFILES\06BD0CA59300EEF3C5A07B4FCB2AE609\GENERATE.STAMP.RULE
+setlocal
+D:\Cmake\bin\cmake.exe -SF:/3D_Restruction/openMVG_build/_deps/rerun_sdk-subbuild -BF:/3D_Restruction/openMVG_build/_deps/rerun_sdk-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file F:/3D_Restruction/openMVG_build/_deps/rerun_sdk-subbuild/rerun_sdk-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
